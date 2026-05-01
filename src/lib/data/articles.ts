@@ -3,13 +3,13 @@ import { Article } from "@/types";
 export const articles: Article[] = [
   {
     slug: "vat-registration-uae-guide",
-    title: "VAT Registration in UAE: Complete Step-by-Step Guide 2024",
-    metaTitle: "VAT Registration UAE: Step-by-Step Guide 2024",
+    title: "VAT Registration in UAE: Complete Step-by-Step Guide 2026",
+    metaTitle: "VAT Registration UAE: Step-by-Step Guide 2026",
     metaDescription:
       "How to register for VAT in UAE. Who must register, required documents, EmaraTax process, timelines, and FTA penalties. Complete guide for UAE businesses.",
     category: "VAT",
-    publishedAt: "2024-01-15",
-    updatedAt: "2024-11-01",
+    publishedAt: "2026-04-28",
+
     readingTime: 7,
     excerpt:
       "VAT registration is mandatory for any UAE business with taxable supplies exceeding AED 375,000. This guide walks you through the full EmaraTax process, required documents, timelines, and how to avoid costly FTA penalties.",
@@ -140,13 +140,13 @@ export const articles: Article[] = [
   },
   {
     slug: "uae-corporate-tax-guide",
-    title: "UAE Corporate Tax: Complete Guide for SMEs 2024",
-    metaTitle: "UAE Corporate Tax Guide for SMEs 2024 | 9% CT Rate",
+    title: "UAE Corporate Tax: Complete Guide for SMEs 2026",
+    metaTitle: "UAE Corporate Tax Guide for SMEs 2026 | 9% CT Rate",
     metaDescription:
       "Everything UAE SMEs need to know about Corporate Tax: who pays, 0% vs 9% rates, registration deadlines, Small Business Relief, and filing via EmaraTax.",
     category: "Corporate Tax",
-    publishedAt: "2024-02-01",
-    updatedAt: "2024-11-01",
+    publishedAt: "2026-04-24",
+
     readingTime: 8,
     excerpt:
       "UAE Corporate Tax (CT) came into effect for financial years starting on or after 1 June 2023. At 9%, it's one of the lowest corporate tax rates in the world — but compliance is mandatory. Here's what every UAE SME needs to know.",
@@ -284,11 +284,11 @@ export const articles: Article[] = [
   {
     slug: "bookkeeping-requirements-uae",
     title: "Bookkeeping for UAE Businesses: FTA Requirements & Best Practices",
-    metaTitle: "Bookkeeping Requirements UAE: FTA Compliance Guide 2024",
+    metaTitle: "Bookkeeping Requirements UAE: FTA Compliance Guide 2026",
     metaDescription:
       "UAE businesses must keep financial records for 5+ years. Learn FTA bookkeeping requirements, IFRS standards, cloud accounting tools, and how to stay compliant.",
     category: "Accounting",
-    publishedAt: "2024-02-20",
+    publishedAt: "2026-04-20",
     readingTime: 6,
     excerpt:
       "UAE law requires businesses to maintain accurate financial records for a minimum of 5 years. Here's what the FTA requires, the IFRS standards you must follow, and the most common bookkeeping mistakes that trigger audits.",
@@ -407,12 +407,12 @@ export const articles: Article[] = [
   },
   {
     slug: "emaratax-vat-return-guide",
-    title: "How to File Your VAT Return on EmaraTax: Complete 2024 Guide",
-    metaTitle: "EmaraTax VAT Return Guide: Step-by-Step Filing 2024",
+    title: "How to File Your VAT Return on EmaraTax: Complete 2026 Guide",
+    metaTitle: "EmaraTax VAT Return Guide: Step-by-Step Filing 2026",
     metaDescription:
       "Step-by-step guide to filing your VAT return on EmaraTax portal. VAT201 walkthrough, output vs input VAT, payment methods, deadlines, and penalties to avoid.",
     category: "VAT",
-    publishedAt: "2024-03-01",
+    publishedAt: "2026-04-16",
     readingTime: 6,
     excerpt:
       "Every VAT-registered UAE business must file a VAT return via EmaraTax, due 28 days after each quarter ends. This guide walks through the VAT201 form, output vs input VAT, payment, and common mistakes that lead to FTA penalties.",
@@ -532,11 +532,11 @@ export const articles: Article[] = [
   {
     slug: "free-zone-vs-mainland-uae-accounting",
     title: "Free Zone vs Mainland UAE: Accounting & Tax Differences Explained",
-    metaTitle: "Free Zone vs Mainland UAE: Tax & Accounting Guide 2024",
+    metaTitle: "Free Zone vs Mainland UAE: Tax & Accounting Guide 2026",
     metaDescription:
       "Free zone vs mainland company UAE: Corporate Tax rates, QFZP 0% eligibility, VAT obligations, accounting requirements and which structure suits your business.",
     category: "Accounting",
-    publishedAt: "2024-03-15",
+    publishedAt: "2026-04-12",
     readingTime: 7,
     excerpt:
       "Choosing between a free zone and mainland company in the UAE has significant accounting and tax implications. This guide compares Corporate Tax treatment, VAT obligations, and record-keeping requirements for each structure.",
@@ -639,12 +639,12 @@ export const articles: Article[] = [
   },
   {
     slug: "uae-payroll-guide-wps",
-    title: "UAE Payroll Guide 2024: WPS, Gratuity & Employer Compliance",
-    metaTitle: "UAE Payroll Guide 2024: WPS, Gratuity & Compliance",
+    title: "UAE Payroll Guide 2026: WPS, Gratuity & Employer Compliance",
+    metaTitle: "UAE Payroll Guide 2026: WPS, Gratuity & Compliance",
     metaDescription:
       "Complete UAE payroll guide: Wages Protection System (WPS), end of service gratuity calculation, annual leave entitlements, GPSSA for UAE nationals, and deadlines.",
     category: "Payroll",
-    publishedAt: "2024-04-01",
+    publishedAt: "2026-04-08",
     readingTime: 7,
     excerpt:
       "UAE employers must pay salaries through the Wages Protection System (WPS) and calculate end-of-service gratuity correctly. This guide covers WPS deadlines, gratuity formulas, annual leave, and GPSSA for UAE nationals.",
@@ -774,6 +774,133 @@ export const articles: Article[] = [
       {
         type: "p",
         text: "Our payroll service covers WPS file preparation and submission, gratuity calculations, leave tracking, GPSSA reporting, and monthly payslips. All processes are MOHRE-compliant. Contact us via WhatsApp to set up payroll for your UAE business.",
+      },
+    ],
+  },
+  {
+    slug: "uae-corporate-tax-deductions-guide",
+    title: "UAE Corporate Tax Deductions 2026: What SMEs Can Claim",
+    metaTitle: "UAE Corporate Tax Deductions 2026: Complete Guide for SMEs",
+    metaDescription:
+      "Which expenses are deductible under UAE Corporate Tax? Salaries, rent, depreciation, interest, and more. A practical guide for UAE SMEs to reduce their CT liability.",
+    category: "Corporate Tax",
+    publishedAt: "2026-04-04",
+    readingTime: 6,
+    excerpt:
+      "Not all business expenses automatically reduce your UAE Corporate Tax bill. Understanding which costs are deductible — and how to document them — can significantly lower your taxable income and avoid FTA penalties.",
+    content: [
+      {
+        type: "p",
+        text: "UAE Corporate Tax (CT) applies a 9% rate on taxable income above AED 375,000. But your taxable income is not the same as your gross revenue — it's your revenue minus allowable deductions. Knowing which expenses qualify, and how to document them properly, can make a significant difference to your CT liability.",
+      },
+      {
+        type: "h2",
+        text: "General Rule: What Makes an Expense Deductible?",
+      },
+      {
+        type: "p",
+        text: "Under Federal Decree-Law No. 47 of 2022, an expense is deductible if it is wholly and exclusively incurred for the purpose of the business, and it is not specifically disallowed. The expense must also be properly documented — the FTA can request supporting invoices, contracts, and bank records during an audit.",
+      },
+      {
+        type: "callout",
+        text: "Key rule: Personal expenses, owner drawings, and costs unrelated to business operations are NOT deductible — even if paid from the business account.",
+      },
+      {
+        type: "h2",
+        text: "Common Allowable Deductions for UAE SMEs",
+      },
+      {
+        type: "ul",
+        items: [
+          "Staff salaries, wages, bonuses, and end-of-service gratuity (EOSB)",
+          "Office rent, utilities, and facilities costs",
+          "Business insurance premiums",
+          "Professional fees (accounting, legal, consultancy)",
+          "Marketing and advertising expenses",
+          "Depreciation on fixed assets (equipment, vehicles, leasehold improvements)",
+          "Bank charges and financing costs (subject to interest limitation rules)",
+          "Travel and business entertainment (with caveats)",
+          "IT infrastructure, software subscriptions, and cloud services",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Salary and Employment Costs",
+      },
+      {
+        type: "p",
+        text: "Salaries paid to employees are fully deductible, including basic pay, housing allowances, transport allowances, and end-of-service gratuity accruals. Pension contributions to the GPSSA for UAE national employees are also deductible. However, excessive remuneration paid to related parties (e.g., owner-directors) may be scrutinised — it must reflect market rates.",
+      },
+      {
+        type: "h2",
+        text: "Interest and Finance Costs: The 30% EBITDA Rule",
+      },
+      {
+        type: "p",
+        text: "UAE CT introduces an interest limitation rule for businesses with net interest expenditure above AED 12 million. For most SMEs, all genuine interest costs on business loans are deductible. However, interest paid to related parties or on loans used for non-business purposes may be challenged. Keep loan agreements and purpose documentation on file.",
+      },
+      {
+        type: "h2",
+        text: "Entertainment and Hospitality: 50% Cap",
+      },
+      {
+        type: "p",
+        text: "Client entertainment — meals, events, gifts — is only 50% deductible under UAE CT. This mirrors international norms and is strictly enforced. Maintain records of the business purpose, attendees, and cost for every entertainment claim. Without documentation, the FTA can disallow the full amount.",
+      },
+      {
+        type: "h2",
+        text: "What Is NOT Deductible",
+      },
+      {
+        type: "ul",
+        items: [
+          "Owner drawings or dividends paid to shareholders",
+          "Personal expenses paid through the business",
+          "Fines and penalties (including FTA penalties)",
+          "Bribes or illegal payments of any kind",
+          "Expenses related to exempt income (e.g., qualifying dividends)",
+          "Capital expenditure — claimed through depreciation instead",
+          "Donations to non-approved entities",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Depreciation and Capital Allowances",
+      },
+      {
+        type: "p",
+        text: "Capital assets (computers, machinery, vehicles, fit-outs) cannot be expensed in full in the year of purchase. Instead, their cost is spread over their useful life via depreciation. UAE CT generally follows IFRS depreciation methods. Keep a fixed asset register updated with purchase dates, costs, depreciation rates, and book values.",
+      },
+      {
+        type: "h2",
+        text: "Related Party Transactions: Transfer Pricing Rules",
+      },
+      {
+        type: "p",
+        text: "Payments made to related parties — directors, shareholders, group companies — must be at arm's length (market rate). The FTA has transfer pricing rules aligned with OECD guidelines. If you pay a related party above market rate, the excess is non-deductible. Maintain transfer pricing documentation for transactions above AED 4 million per year with any single related party.",
+      },
+      {
+        type: "callout",
+        text: "Practical tip: Keep a separate expense ledger for each deduction category. When your accountant prepares your CT return, clean records mean faster preparation and lower risk of FTA queries.",
+      },
+      {
+        type: "h2",
+        text: "How to Maximise Your Deductions Legally",
+      },
+      {
+        type: "ol",
+        items: [
+          "Ensure every business expense is supported by an invoice or receipt",
+          "Separate personal and business accounts — never mix them",
+          "Record the business purpose for entertainment and travel costs",
+          "Maintain a fixed asset register with depreciation schedules",
+          "Review related-party payments annually to confirm arm's-length pricing",
+          "Work with an FTA-registered accountant to review your CT position before filing",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our team prepares UAE Corporate Tax returns for SMEs across all sectors. We review your expense ledger, identify all allowable deductions, and ensure your filing is accurate and FTA-compliant. Message us on WhatsApp for a free 15-minute consultation.",
       },
     ],
   },

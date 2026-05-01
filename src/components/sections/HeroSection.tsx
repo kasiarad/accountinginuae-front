@@ -2,7 +2,8 @@
 
 import { ArrowRight, MessageCircle, Star, ShieldCheck, Clock, CheckCircle2 } from "lucide-react";
 import AnimatedCounter from "@/components/common/AnimatedCounter";
-import { WHATSAPP_URL, BOOKING_URL } from "@/lib/constants";
+import CalButton from "@/components/common/CalButton";
+import { WHATSAPP_URL } from "@/lib/constants";
 
 export default function HeroSection() {
   return (
@@ -36,15 +37,10 @@ export default function HeroSection() {
 
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row gap-4 mb-10">
-              <a
-                href={BOOKING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#0D9488] text-white font-semibold text-base hover:bg-[#0F766E] active:scale-[0.98] transition-all duration-150 shadow-lg shadow-[#0D9488]/20"
-              >
+              <CalButton className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#0D9488] text-white font-semibold text-base hover:bg-[#0F766E] active:scale-[0.98] transition-all duration-150 shadow-lg shadow-[#0D9488]/20">
                 Book a Free Consultation
                 <ArrowRight className="w-4 h-4" />
-              </a>
+              </CalButton>
               <a
                 href={WHATSAPP_URL}
                 target="_blank"

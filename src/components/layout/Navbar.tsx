@@ -1,10 +1,10 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Menu, MessageCircle } from "lucide-react";
+import { Menu, MessageCircle, Calendar } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { WHATSAPP_URL, COMPANY_NAME } from "@/lib/constants";
-import QuoteModal from "@/components/common/QuoteModal";
+import CalButton from "@/components/common/CalButton";
 import {
   Sheet,
   SheetContent,
@@ -72,9 +72,10 @@ export default function Navbar() {
               <MessageCircle className="w-4 h-4" />
               WhatsApp Us
             </a>
-            <QuoteModal
-              triggerClassName="inline-flex items-center px-4 py-2 rounded-lg bg-[#0D9488] text-white text-sm font-medium hover:bg-[#0F766E] transition-colors duration-150"
-            />
+            <CalButton className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0D9488] text-white text-sm font-medium hover:bg-[#0F766E] transition-colors duration-150">
+              <Calendar className="w-4 h-4" />
+              Book a Call
+            </CalButton>
           </div>
 
           {/* Mobile Menu */}
@@ -111,9 +112,10 @@ export default function Navbar() {
                   <MessageCircle className="w-4 h-4" />
                   WhatsApp Us
                 </a>
-                <QuoteModal
-                  triggerClassName="flex items-center justify-center w-full px-4 py-2.5 rounded-lg bg-[#0D9488] text-white font-medium hover:bg-[#0F766E] transition-colors"
-                />
+                <CalButton className="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-lg bg-[#0D9488] text-white font-medium hover:bg-[#0F766E] transition-colors">
+                  <Calendar className="w-4 h-4" />
+                  Book a Call
+                </CalButton>
               </div>
             </SheetContent>
           </Sheet>

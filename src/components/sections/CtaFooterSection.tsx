@@ -1,5 +1,6 @@
 import { MessageCircle, Calendar, ArrowRight, ShieldCheck, CheckCircle2, Users } from "lucide-react";
-import { WHATSAPP_URL, BOOKING_URL } from "@/lib/constants";
+import CalButton from "@/components/common/CalButton";
+import { WHATSAPP_URL } from "@/lib/constants";
 
 const trustItems = [
   { icon: ShieldCheck, text: "FTA Registered" },
@@ -35,16 +36,11 @@ export default function CtaFooterSection() {
             <MessageCircle className="w-4 h-4" />
             WhatsApp Us
           </a>
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-white text-[#0F172A] font-semibold hover:bg-slate-100 active:scale-[0.98] transition-all duration-150"
-          >
+          <CalButton className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-white text-[#0F172A] font-semibold hover:bg-slate-100 active:scale-[0.98] transition-all duration-150">
             <Calendar className="w-4 h-4 text-[#0D9488]" />
             Book a Free Call
             <ArrowRight className="w-4 h-4" />
-          </a>
+          </CalButton>
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-6">
